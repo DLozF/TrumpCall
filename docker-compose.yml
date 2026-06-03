@@ -1,0 +1,7 @@
+services:
+  trumpcall:
+    build: .
+    env_file: .env
+    restart: unless-stopped
+    environment:
+      - TZ=America/Chicago
